@@ -658863,6 +658863,7 @@
 ./poc/cve/CVE-2026-6495-ajax_load_more-1baa699e-b071-490c-b932-2dea603165e1.yaml
 ./poc/cve/CVE-2026-6495.yaml
 ./poc/cve/CVE-2026-6498-restaurant_reservations-8ee08aac-7bcc-4809-a5aa-7b95ed736f19.yaml
+./poc/cve/CVE-2026-65014.yaml
 ./poc/cve/CVE-2026-6504-royal_elementor_addons-ed86e902-7637-481d-9005-7025187ba200.yaml
 ./poc/cve/CVE-2026-6506-infusedwoopro-6363b693-91b8-41cb-b13a-df6fdf9402c5.yaml
 ./poc/cve/CVE-2026-6510-infusedwoopro-08cb8ba1-1976-438b-8e0b-0a8be08aad6c.yaml
@@ -827816,6 +827817,7 @@
 ./poc/other/catch_under_construction-ba5656b9-615d-4764-974a-301d3dd748e8.yaml
 ./poc/other/catch_under_construction-ba5656b9-615d-4764-974a-301d3dd748e8_1.yaml
 ./poc/other/catchclaw.example.yaml
+./poc/other/catchclaw.plugin.example.yaml
 ./poc/other/catchers-helpdesk-09712df89f849ba85b08f5f0deb0865b.yaml
 ./poc/other/catchers-helpdesk-09712df89f849ba85b08f5f0deb0865b_1.yaml
 ./poc/other/catchers-helpdesk-09712df89f849ba85b08f5f0deb0865b_2.yaml
