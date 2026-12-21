@@ -651367,6 +651367,7 @@
 ./poc/cve/CVE-2026-22739_7.yaml
 ./poc/cve/CVE-2026-22739_8.yaml
 ./poc/cve/CVE-2026-22739_9.yaml
+./poc/cve/CVE-2026-22765.yaml
 ./poc/cve/CVE-2026-2277-rexcrawler-2a17f466-bc4b-4668-8ff9-e8b316e3b5b7.yaml
 ./poc/cve/CVE-2026-2277-rexcrawler-2a17f466-bc4b-4668-8ff9-e8b316e3b5b7_1.yaml
 ./poc/cve/CVE-2026-22777.yaml
@@ -1001192,6 +1001193,7 @@
 ./poc/other/wykop_2.yaml
 ./poc/other/wykop_3.yaml
 ./poc/other/wyse-devmgr.yaml
+./poc/other/wyse_management_suite.yaml
 ./poc/other/wysija-newsletters-0bf7b166a402348ceecee4b3a4a40f66.yaml
 ./poc/other/wysija-newsletters-0bf7b166a402348ceecee4b3a4a40f66_3.yaml
 ./poc/other/wysija-newsletters-1567e07412dc96132cb46c30959fb2c1.yaml
